@@ -1,0 +1,111 @@
+
+.detail-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #f4f7fc;
+}
+
+.conference-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+.conference-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.conference-content {
+  padding: 25px;
+}
+
+.conference-label {
+  display: inline-block;
+  color: #3157a4;
+  background: #e8efff;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  color: #243b63;
+  font-size: 26px;
+  margin: 15px 0;
+}
+
+.description {
+  color: #666;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.info-list {
+  margin-top: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.info-icon {
+  font-size: 23px;
+}
+
+.info-item strong {
+  color: #243b63;
+  font-size: 14px;
+}
+
+.info-item p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.back-button {
+  margin-top: 25px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #3157a4;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #243b63;
+}
+
+.not-found {
+  text-align: center;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.not-found h2 {
+  color: #243b63;
+}
+
+.not-found p {
+  color: #777;
+}

@@ -5,6 +5,7 @@ import { ProfilUtilisateur } from './pages/profil-utilisateur/profil-utilisateur
 import { ListeAmis } from './pages/liste-amis/liste-amis';
 import { Notifications } from './pages/notifications/notifications';
 import { Notfound } from './pages/notfound/notfound';
+import { Detailconference } from './pages/detailconference/detailconference';
 
 export const routes: Routes = [
   {path:"home", component: Home},
@@ -13,5 +14,6 @@ export const routes: Routes = [
   {path:"liste-amis",component:ListeAmis},
   {path:"notiications", component: Notifications},
   {path:"", redirectTo:"home", pathMatch:"full"},
+  {path:"conference/:id", component: Detailconference},
   {path:"**", component:Notfound},
 ];

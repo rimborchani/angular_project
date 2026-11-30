@@ -1,0 +1,67 @@
+
+<div class="detail-container">
+
+  <div *ngIf="conference; else notFound" class="conference-card">
+
+    <img
+      [src]="conference.picture"
+      [alt]="conference.title"
+      class="conference-image"
+    >
+
+    <div class="conference-content">
+
+      <span class="conference-label">Détails de la conférence</span>
+
+      <h1>{{ conference.title }}</h1>
+
+      <p class="description">
+        {{ conference.description }}
+      </p>
+
+      <div class="info-list">
+
+        <div class="info-item">
+          <span class="info-icon">📅</span>
+          <div>
+            <strong>Date</strong>
+            <p>{{ conference.date }}</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">👥</span>
+          <div>
+            <strong>Nombre maximum</strong>
+            <p>{{ conference.nbrMax }} participants</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">🎟️</span>
+          <div>
+            <strong>Réservations</strong>
+            <p>{{ conference.nbrRevervation }}</p>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="back-button" routerLink="/home">
+        ← Retour aux conférences
+      </button>
+
+    </div>
+  </div>
+
+  <ng-template #notFound>
+    <div class="not-found">
+      <h2>Conférence introuvable !</h2>
+      <p>Cette conférence n'existe pas.</p>
+      <button class="back-button" routerLink="/home">
+        Retour
+      </button>
+    </div>
+  </ng-template>
+
+</div>
