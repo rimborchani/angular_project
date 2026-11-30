@@ -273,3 +273,55 @@
     height: 210px;
   }
 }
+
+/* Conteneur des deux boutons */
+.buttons-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+/* Style commun */
+.buttons-wrapper .btn {
+  flex: 1;
+  padding: 10px 8px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Bouton détail */
+.detail-btn {
+  background-color: #e8efff;
+  color: #3157a4;
+  border: 1px solid #3157a4;
+}
+
+.detail-btn:hover {
+  background-color: #3157a4;
+  color: white;
+}
+
+/* Bouton participer */
+.details-btn {
+  color: white;
+  border: none;
+}
+
+.btn-green {
+  background-color: #28a745;
+}
+
+.btn-orange {
+  background-color: #f39c12;
+}
+
+.btn-red {
+  background-color: #dc3545;
+}
+
+.details-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

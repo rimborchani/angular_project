@@ -66,23 +66,38 @@
 
               </div>
 
-              <button
-                class="btn details-btn"
-                [ngClass]="{
-                  'btn-green': getRemaining(conf) >= 10,
-                  'btn-orange': getRemaining(conf) > 0 && getRemaining(conf) < 10,
-                  'btn-red': getRemaining(conf) === 0
-                }"
-                [disabled]="getRemaining(conf) === 0"
-                (click)="participate(conf)">
+              <!-- BOUTONS -->
+              <div class="buttons-wrapper">
 
-                @if (getRemaining(conf) === 0) {
-                  Complet
-                } @else {
-                  Participer
-                }
+                <!-- BOUTON DETAIL -->
+                <button
+                  class="btn detail-btn"
+                  [routerLink]="['/conference', conf.id]">
 
-              </button>
+                  Voir détails
+
+                </button>
+
+                <!-- BOUTON PARTICIPER -->
+                <button
+                  class="btn details-btn"
+                  [ngClass]="{
+                    'btn-green': getRemaining(conf) >= 10,
+                    'btn-orange': getRemaining(conf) > 0 && getRemaining(conf) < 10,
+                    'btn-red': getRemaining(conf) === 0
+                  }"
+                  [disabled]="getRemaining(conf) === 0"
+                  (click)="participate(conf)">
+
+                  @if (getRemaining(conf) === 0) {
+                    Complet
+                  } @else {
+                    Participer
+                  }
+
+                </button>
+
+              </div>
 
             </div>
           </div>
