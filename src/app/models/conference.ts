@@ -1,4 +1,5 @@
-class Conference{
+//dto ;reponse backend
+interface Conference{
   id:number;
   title :string;
   description:string;
