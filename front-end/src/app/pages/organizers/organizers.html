@@ -1,0 +1,93 @@
+
+<div class="organizers-container">
+
+  <div class="header">
+    <div>
+      <h1>Gestion des organisateurs</h1>
+      <p>Consultez et gérez les organisateurs de vos événements.</p>
+    </div>
+
+    <button class="add-btn" (click)="add()">
+      <span>＋</span> Ajouter un organisateur
+    </button>
+  </div>
+
+  <div class="table-container">
+
+    <table class="organizers-table">
+
+      <thead>
+      <tr>
+        <th>Photo</th>
+        <th>Nom complet</th>
+        <th>Email</th>
+        <th>Université</th>
+        <th>Actions</th>
+      </tr>
+      </thead>
+
+      <tbody>
+
+        @for (org of listOrganizers; track org.id) {
+          <tr>
+
+            <td>
+              <img
+                [src]="org.picture"
+                [alt]="org.name"
+                class="organizer-image">
+            </td>
+
+            <td class="name-column">
+              {{ org.name }}
+            </td>
+
+            <td class="email-column">
+              {{ org.email }}
+            </td>
+
+            <td>
+              <span class="university-badge">
+                {{ org.university }}
+              </span>
+            </td>
+
+            <td>
+              <div class="action-buttons">
+
+                <button
+                  class="update-btn"
+                  (click)="update(org.id)">
+                  ✏️ Update
+                </button>
+
+                <button
+                  class="delete-btn"
+                  (click)="delete(org.id)">
+                  🗑 Delete
+                </button>
+
+              </div>
+            </td>
+
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="5" class="empty-message">
+              Aucun organisateur trouvé.
+            </td>
+          </tr>
+        }
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <div class="table-footer">
+    Nombre total d'organisateurs :
+    <strong>{{ listOrganizers.length }}</strong>
+  </div>
+
+</div>

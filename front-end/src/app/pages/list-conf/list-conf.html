@@ -1,0 +1,54 @@
+
+<div class="container">
+
+  <h2>Liste des conférences</h2>
+
+  <!-- Recherche -->
+  <input
+    type="text"
+    [(ngModel)]="searchTitle"
+    placeholder="Rechercher une conférence..."
+    class="search-input"
+  />
+
+  <!-- Liste des conférences -->
+  <div class="conference-list">
+
+    <div class="card" *ngFor="let conf of filteredList">
+
+      <h3>{{ conf.title }}</h3>
+
+      <p><strong>Description :</strong> {{ conf.description }}</p>
+
+      <p><strong>Nombre maximum :</strong> {{ conf.nbrMax }}</p>
+
+      <p><strong>Réservations :</strong> {{ conf.nbrRevervation }}</p>
+
+      <p>
+        <strong>Places restantes :</strong>
+        {{ getRemaining(conf) }}
+      </p>
+
+      <!-- Bouton participer -->
+      <button
+        (click)="participate(conf)"
+        [disabled]="getRemaining(conf) === 0">
+
+        Participer
+
+      </button>
+
+      <a [routerLink]="['/detailconference', conf.id]">
+        Voir détails
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- Aucun résultat -->
+  <p *ngIf="filteredList.length === 0">
+    Aucune conférence trouvée.
+  </p>
+
+</div>

@@ -1,0 +1,195 @@
+
+.organizers-container {
+  padding: 40px;
+  background: #f5f7fc;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.header h1 {
+  color: #243b63;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #777;
+  font-size: 15px;
+}
+
+/* Add button */
+.add-btn {
+  background: #3157a4;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.add-btn:hover {
+  background: #243b63;
+}
+
+/* Table container */
+.table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  overflow-x: auto;
+}
+
+/* Table */
+.organizers-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+/* Table header */
+.organizers-table thead {
+  background: #243b63;
+  color: white;
+}
+
+.organizers-table th {
+  padding: 18px 15px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Table body */
+.organizers-table td {
+  padding: 15px;
+  border-bottom: 1px solid #edf0f5;
+  color: #555;
+  font-size: 14px;
+}
+
+.organizers-table tbody tr {
+  transition: 0.2s;
+}
+
+.organizers-table tbody tr:hover {
+  background: #f5f8ff;
+}
+
+/* ID */
+.id-column {
+  color: #3157a4 !important;
+  font-weight: bold;
+}
+
+/* Image */
+.organizer-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5ebf8;
+}
+
+/* Name */
+.name-column {
+  color: #243b63 !important;
+  font-weight: 600;
+}
+
+/* Email */
+.email-column {
+  color: #777 !important;
+}
+
+/* University */
+.university-badge {
+  background: #eaf0ff;
+  color: #3157a4;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.update-btn,
+.delete-btn {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.update-btn {
+  background: #fff3d9;
+  color: #d18b00;
+}
+
+.update-btn:hover {
+  background: #f5d995;
+}
+
+.delete-btn {
+  background: #ffe8e6;
+  color: #d93636;
+}
+
+.delete-btn:hover {
+  background: #f8cfcb;
+}
+
+/* Empty message */
+.empty-message {
+  text-align: center !important;
+  padding: 35px !important;
+  color: #888 !important;
+}
+
+/* Footer */
+.table-footer {
+  text-align: right;
+  padding: 20px 5px;
+  color: #777;
+  font-size: 14px;
+}
+
+.table-footer strong {
+  color: #3157a4;
+  font-size: 17px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .organizers-container {
+    padding: 20px 12px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+}
