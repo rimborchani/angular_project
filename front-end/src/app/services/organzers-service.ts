@@ -6,7 +6,7 @@ import { organizers } from '../models/orgonizers';
   providedIn: 'root',
 })
 export class OrganzersService {
-  urlbackend :string="http://localhost:8089/api/organizers";
+  urlbackend :string="https://angular-project-1-hb5d.onrender.com/api/organizers";
   //constructor(private http:HttpClient) {
   //}
   private http=inject(HttpClient);

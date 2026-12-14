@@ -6,7 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class ConferenceService {
 
-  urlbackend: string = 'http://localhost:8089/api/conferences';
+  urlbackend: string = 'https://angular-project-1-hb5d.onrender.com/api/conferences';
 
   private http = inject(HttpClient);
 
